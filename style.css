@@ -1,0 +1,43 @@
+body {
+    width: 800px;
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+    background-color: #0a0909;
+}
+
+h1 {
+    text-align: center;
+    color:blue;
+    margin-bottom: 25px;
+}
+
+.full-img {
+    position: relative;
+}
+
+.displayed-img {
+    width: 100%;
+    display: block;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+button {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.thumb-bar img {
+    width: 20%;
+    float: left;
+    cursor: pointer;
+}
